@@ -1,10 +1,10 @@
-<tp-html-viewer label="tp-video-player" allow-script>
+<tp-html-viewer label="tp-video-player" allow-script preserve-source>
   <template>
-    <div role="example" label="Basic usage">
+    <div role="example" label="Basic usage" data-description="Play the three-second moving-shapes clip, pause it and seek with the native video controls.">
       <tp-video-player src="/docs/components/video-player/examples/clip-1.mp4" controls="" label="Moving shapes"></tp-video-player>
     </div>
 
-    <div role="example" label="Javascript API">
+    <div role="example" label="Javascript API" data-description="Create the Basic usage example entirely with JavaScript and explicit component imports. Run the example to obtain the same content and interactions without the autoloader.">
       <script type="module">
       import "/components/video-player/video-player.js";
 
@@ -20,8 +20,18 @@
       </script>
     </div>
 
-    <div role="example" label="YouTube video">
-      <tp-video-player src="https://www.youtube.com/watch?v=4n0M4YRAVjc" controls="" label="Virtual reality introduction"></tp-video-player>
+    <div role="example" label="YouTube video" data-description="Play the author’s French virtual-reality introduction with the YouTube controls. Internet access and an embeddable video are required.">
+      <button type="button" id="load-video">Load the video from YouTube</button>
+      <script type="module">
+        const button = document.getElementById("load-video");
+        button.addEventListener("click", () => {
+          const player = document.createElement("tp-video-player");
+          player.setAttribute("label", "Virtual reality introduction");
+          player.setAttribute("controls", "");
+          player.setAttribute("src", "https://www.youtube.com/watch?v=4n0M4YRAVjc");
+          button.replaceWith(player);
+        });
+      </script>
     </div>
   </template>
 </tp-html-viewer>

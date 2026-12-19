@@ -285,64 +285,6 @@
   min-inline-size: 0;
 }
 </style>
-<style id="tp-md-toc-styles" data-tp-markdown-style="tp-md-toc-styles">
-details[data-markdown-toc] {
-  background: color-mix(in srgb, Canvas 94%, CanvasText 6%);
-  border: 1px solid color-mix(in srgb, CanvasText 12%, transparent);
-  backdrop-filter: blur(8px);
-  position: relative;
-  z-index: 20;
-}
-
-details[data-markdown-toc] ul {
-  margin-block: 0;
-}
-
-details[data-markdown-toc] li {
-  margin-block: 0.1rem;
-}
-
-details[data-markdown-toc] ul[data-toc-numbered] {
-  list-style: none;
-  padding-inline-start: 1rem;
-}
-
-details[data-markdown-toc] ul[data-toc-numbered] ul[data-toc-numbered] {
-  padding-inline-start: 1rem;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] {
-  float: inline-end;
-  inline-size: min(18rem, 35%);
-  margin-inline-start: 1rem;
-  margin-block: 0 1rem;
-  border-left: none;
-  position: relative;
-  z-index: 20;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc] {
-  position: sticky;
-  inset-block-start: 1rem;
-  z-index: 20;
-}
-
-.tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc][open] {
-  z-index: 100;
-}
-
-@media (max-width: 60rem) {
-  .tp-md-toc-aside[data-markdown-toc-position='end'] {
-    float: none;
-    inline-size: auto;
-    margin-inline-start: 0;
-  }
-
-  .tp-md-toc-aside[data-markdown-toc-position='end'] details[data-markdown-toc] {
-    position: static;
-  }
-}
-</style>
 <style id="tp-md-layout-styles" data-tp-markdown-style="tp-md-layout-styles">
 .stack {
   display: flex;
@@ -510,76 +452,6 @@ details[data-markdown-toc] ul[data-toc-numbered] ul[data-toc-numbered] {
 
 .card > :last-child {
   margin-block-end: 0;
-}
-</style>
-<style id="tp-md-tables-styles" data-tp-markdown-style="tp-md-tables-styles">
-.tp-md-table {
-  inline-size: 100%;
-  border-collapse: collapse;
-  margin-block: 1rem;
-}
-
-.tp-md-table th,
-.tp-md-table td {
-  padding: 0.5rem 0.75rem;
-  border: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
-  text-align: start;
-  vertical-align: top;
-}
-
-.tp-md-table th {
-  font-weight: 700;
-  background: color-mix(in srgb, CanvasText 8%, Canvas);
-}
-
-.tp-md-table tbody tr:nth-child(even) {
-  background: color-mix(in srgb, CanvasText 4%, Canvas);
-}
-
-.tp-md-table td.tp-md-table-number {
-  text-align: end;
-  font-variant-numeric: tabular-nums;
-}
-
-.tp-md-block-table :where(th, td) > :first-child,
-.tp-md-list-table :where(th, td) > :first-child,
-.tp-md-table :where(td, th) > :first-child {
-  margin-block-start: 0;
-}
-
-.tp-md-block-table :where(th, td) > :last-child,
-.tp-md-list-table :where(th, td) > :last-child,
-.tp-md-table :where(td, th) > :last-child {
-  margin-block-end: 0;
-}
-
-.tp-md-table :where(td, th) :where(ul, ol) {
-  padding-inline-start: 1.5rem;
-  margin-block: 0.5rem;
-}
-
-.tp-md-table :where(td, th) :where(ul, ol) :where(ul, ol) {
-  margin-block: 0.25rem;
-}
-
-table.tp-md-table.tp-md-list-table td ul,
-table.tp-md-table.tp-md-list-table td ol,
-table.tp-md-table.tp-md-list-table th ul,
-table.tp-md-table.tp-md-list-table th ol {
-  list-style-position: outside;
-  padding-inline-start: 2rem;
-  margin-inline-start: 0;
-}
-
-table.tp-md-table.tp-md-list-table td li,
-table.tp-md-table.tp-md-list-table th li {
-  display: list-item;
-  margin-inline-start: 0;
-}
-
-table.tp-md-table.tp-md-list-table td,
-table.tp-md-table.tp-md-list-table th {
-  overflow: visible;
 }
 </style>
 <style id="tp-md-mdviewer-styles" data-tp-markdown-style="tp-md-mdviewer-styles">
@@ -983,7 +855,7 @@ table.tp-md-table.tp-md-list-table th {
 <h1 id="construire-un-angle-de-90%C2%B0" tabindex="-1">Construire un angle de 90°</h1>
 <p>Atelier <strong>sans built-in</strong> : utiliser les points, droites, segments, cercles et intersections ; les mesures servent au contrôle.</p>
 <h2 id="%C3%A0-construire" tabindex="-1">À construire</h2>
-<ol data-choice-list="tp-md-choice-list-1">
+<ol>
 <li>Tracer deux cercles de centres O et A et de rayon OA. Leur intersection supérieure S forme un triangle équilatéral.</li>
 <li>Pour obtenir 90°, prendre L, autre extrémité du diamètre AO, puis construire la médiatrice de AL ; elle coupe le cercle en N.</li>
 <li>Garder la direction ON, perpendiculaire à OA.</li>
