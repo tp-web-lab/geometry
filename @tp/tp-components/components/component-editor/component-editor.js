@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/component-editor2.js";export{e as TpComponentEditor};
+import{t as e}from"../../chunks/component-editor2.js?tpv=51452470144-1";export{e as TpComponentEditor};

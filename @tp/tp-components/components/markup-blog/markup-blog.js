@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/markup-blog2.js";export{e as TpMarkupBlog};
+import{t as e}from"../../chunks/markup-blog2.js?tpv=51452470144-1";export{e as TpMarkupBlog};

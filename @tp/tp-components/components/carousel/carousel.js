@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/carousel2.js";export{e as TpCarousel};
+import{t as e}from"../../chunks/carousel2.js?tpv=51452470144-1";export{e as TpCarousel};

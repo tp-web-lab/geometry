@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/game-life.js";export{e as TpGameLife};
+import{t as e}from"../../chunks/game-life.js?tpv=51452470144-1";export{e as TpGameLife};

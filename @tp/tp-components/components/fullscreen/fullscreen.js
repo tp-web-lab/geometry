@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/fullscreen.js";export{e as TpFullscreen};
+import{t as e}from"../../chunks/fullscreen.js?tpv=51452470144-1";export{e as TpFullscreen};

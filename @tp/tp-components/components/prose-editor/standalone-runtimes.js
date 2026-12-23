@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/standalone-runtimes.js";import"./standalone-modules.js";export{e as embedRuntimes};
+import{t as e}from"../../chunks/standalone-runtimes.js?tpv=51452470144-1";import"./standalone-modules.js?tpv=51452470144-1";export{e as embedRuntimes};

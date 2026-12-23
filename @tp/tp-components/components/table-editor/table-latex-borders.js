@@ -1,1 +1,1 @@
-import{p as e}from"../../chunks/table-rich-latex.js";export{e as tableLatexBorders};
+import{p as e}from"../../chunks/table-rich-latex.js?tpv=51452470144-1";export{e as tableLatexBorders};

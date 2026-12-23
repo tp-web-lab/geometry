@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/button.js";export{e as TpButton};
+import{t as e}from"../../chunks/button.js?tpv=51452470144-1";export{e as TpButton};

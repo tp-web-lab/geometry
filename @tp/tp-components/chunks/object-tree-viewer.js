@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime.js";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+import{n as e}from"./rolldown-runtime.js?tpv=51452470144-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
   <title>object-tree-viewer</title>
   <svg x="1" y="1" width="18" height="18" viewBox="0 0 32 32" preserveAspectRatio="xMidYMid meet">
     <defs>

@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/xy-plot2.js";export{e as TpXYPlot};
+import{t as e}from"../../chunks/xy-plot2.js?tpv=51452470144-1";export{e as TpXYPlot};

@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/draft.js";export{e as TpDraft};
+import{t as e}from"../../chunks/draft.js?tpv=51452470144-1";export{e as TpDraft};

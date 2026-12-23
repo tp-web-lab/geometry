@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/table-editor2.js";export{e as TpTableEditor};
+import{t as e}from"../../chunks/table-editor2.js?tpv=51452470144-1";export{e as TpTableEditor};

@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/prolog-tracer2.js";export{e as TpPrologTracer};
+import{t as e}from"../../chunks/prolog-tracer2.js?tpv=51452470144-1";export{e as TpPrologTracer};

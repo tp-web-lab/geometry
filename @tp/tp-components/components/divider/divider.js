@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/divider.js";export{e as TpDivider};
+import{t as e}from"../../chunks/divider.js?tpv=51452470144-1";export{e as TpDivider};

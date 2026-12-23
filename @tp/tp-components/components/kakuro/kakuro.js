@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/kakuro2.js";export{e as TpKakuro};
+import{t as e}from"../../chunks/kakuro2.js?tpv=51452470144-1";export{e as TpKakuro};

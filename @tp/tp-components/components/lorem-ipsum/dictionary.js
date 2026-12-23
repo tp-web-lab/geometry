@@ -1,1 +1,1 @@
-import{a as e}from"../../chunks/lorem.js";export{e as DICTIONARY};
+import{a as e}from"../../chunks/lorem.js?tpv=51452470144-1";export{e as DICTIONARY};

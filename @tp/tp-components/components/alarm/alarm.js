@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/alarm.js";export{e as TpAlarm};
+import{t as e}from"../../chunks/alarm.js?tpv=51452470144-1";export{e as TpAlarm};

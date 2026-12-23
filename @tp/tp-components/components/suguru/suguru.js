@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/suguru2.js";export{e as TpSuguru};
+import{t as e}from"../../chunks/suguru2.js?tpv=51452470144-1";export{e as TpSuguru};

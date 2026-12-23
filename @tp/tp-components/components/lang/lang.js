@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/lang.js";export{e as TpLang};
+import{t as e}from"../../chunks/lang.js?tpv=51452470144-1";export{e as TpLang};

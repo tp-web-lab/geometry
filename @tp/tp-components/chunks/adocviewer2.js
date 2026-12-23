@@ -1,1 +1,1 @@
-import{t as e}from"./adocviewer.js";export{e as defineAdocViewer};
+import{t as e}from"./adocviewer.js?tpv=51452470144-1";export{e as defineAdocViewer};

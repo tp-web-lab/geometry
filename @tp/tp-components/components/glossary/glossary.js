@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/glossary2.js";export{e as TpGlossary};
+import{t as e}from"../../chunks/glossary2.js?tpv=51452470144-1";export{e as TpGlossary};

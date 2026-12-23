@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/diff-code-editor2.js";export{e as TpDiffCodeEditor};
+import{t as e}from"../../chunks/diff-code-editor2.js?tpv=51452470144-1";export{e as TpDiffCodeEditor};

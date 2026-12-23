@@ -1,1 +1,1 @@
-import{t as e}from"../chunks/markup-native-table.js";export{e as markupNativeTable};
+import{t as e}from"../chunks/markup-native-table.js?tpv=51452470144-1";export{e as markupNativeTable};

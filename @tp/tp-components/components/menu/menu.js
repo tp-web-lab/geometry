@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/menu.js";export{e as TpMenu};
+import{t as e}from"../../chunks/menu.js?tpv=51452470144-1";export{e as TpMenu};

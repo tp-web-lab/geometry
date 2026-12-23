@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/solitaire2.js";export{e as TpSolitaire};
+import{t as e}from"../../chunks/solitaire2.js?tpv=51452470144-1";export{e as TpSolitaire};

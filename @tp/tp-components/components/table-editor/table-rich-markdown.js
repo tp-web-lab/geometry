@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/table-rich-markdown.js";export{e as tableRichMarkdown};
+import{t as e}from"../../chunks/table-rich-markdown.js?tpv=51452470144-1";export{e as tableRichMarkdown};

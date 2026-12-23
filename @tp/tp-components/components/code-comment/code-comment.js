@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/code-comment.js";export{e as TpCodeComment};
+import{t as e}from"../../chunks/code-comment.js?tpv=51452470144-1";export{e as TpCodeComment};

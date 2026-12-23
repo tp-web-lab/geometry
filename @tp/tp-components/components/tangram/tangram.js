@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/tangram2.js";export{e as TpTangram};
+import{t as e}from"../../chunks/tangram2.js?tpv=51452470144-1";export{e as TpTangram};

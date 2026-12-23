@@ -1,4 +1,4 @@
-import{t as e}from"./markdown-style-registry.js";import{t}from"./simple-list-fence.js";var n=`tp-md-sudoku-styles`,r=`
+import{t as e}from"./markdown-style-registry.js?tpv=51452470144-1";import{t}from"./simple-list-fence.js?tpv=51452470144-1";var n=`tp-md-sudoku-styles`,r=`
 .tp-sudoku {
   box-sizing: border-box;
   display: block;

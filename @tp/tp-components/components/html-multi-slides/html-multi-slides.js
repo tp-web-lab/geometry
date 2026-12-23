@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/markup-multi-slides.js";var t=class extends e{get fixedLanguage(){return`html`}};customElements.get(`tp-html-multi-slides`)||customElements.define(`tp-html-multi-slides`,t);export{t as TpHtmlMultiSlides};
+import{t as e}from"../../chunks/markup-multi-slides.js?tpv=51452470144-1";var t=class extends e{get fixedLanguage(){return`html`}};customElements.get(`tp-html-multi-slides`)||customElements.define(`tp-html-multi-slides`,t);export{t as TpHtmlMultiSlides};
 //# sourceMappingURL=html-multi-slides.js.map

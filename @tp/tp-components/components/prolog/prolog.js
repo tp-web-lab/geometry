@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/prolog2.js";export{e as TpProlog};
+import{t as e}from"../../chunks/prolog2.js?tpv=51452470144-1";export{e as TpProlog};

@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/listof2.js";export{e as TpListof};
+import{t as e}from"../../chunks/listof2.js?tpv=51452470144-1";export{e as TpListof};

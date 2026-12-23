@@ -1,4 +1,4 @@
-import{COLORS as e,DEFAULT_PALETTE as t,SHAPES as n}from"../word-cloud/palettes.js";var r=`
+import{COLORS as e,DEFAULT_PALETTE as t,SHAPES as n}from"../word-cloud/palettes.js?tpv=51452470144-1";var r=`
 <article>
   <h3>Rank the words</h3>
   <pre><code>Music

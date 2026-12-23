@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/exercise.js";export{e as TpExercise};
+import{t as e}from"../../chunks/exercise.js?tpv=51452470144-1";export{e as TpExercise};

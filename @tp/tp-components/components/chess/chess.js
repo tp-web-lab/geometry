@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/chess2.js";export{e as TpChess};
+import{t as e}from"../../chunks/chess2.js?tpv=51452470144-1";export{e as TpChess};

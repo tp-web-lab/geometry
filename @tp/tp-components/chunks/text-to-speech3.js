@@ -1,4 +1,4 @@
-import{t as e}from"./markdown-style-registry.js";var t=`tp-md-text-to-speech-styles`,n=`
+import{t as e}from"./markdown-style-registry.js?tpv=51452470144-1";var t=`tp-md-text-to-speech-styles`,n=`
 .tp-md-text-to-speech,
 .tp-md-text-to-speech-block button {
   cursor: pointer;

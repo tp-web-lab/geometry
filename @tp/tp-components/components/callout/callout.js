@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/callout.js";export{e as TpCallout};
+import{t as e}from"../../chunks/callout.js?tpv=51452470144-1";export{e as TpCallout};

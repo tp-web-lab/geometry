@@ -1,4 +1,4 @@
-import{textEnvironmentExamples as e}from"./markup-text-environment-fixtures.js";var t={textEnvironments:Object.values(e).join(`
+import{textEnvironmentExamples as e}from"./markup-text-environment-fixtures.js?tpv=51452470144-1";var t={textEnvironments:Object.values(e).join(`
 
 `),arrayTabularx:String.raw`\usepackage{array,tabularx}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}

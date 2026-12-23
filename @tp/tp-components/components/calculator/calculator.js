@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/calculator.js";export{e as TpCalculator};
+import{t as e}from"../../chunks/calculator.js?tpv=51452470144-1";export{e as TpCalculator};

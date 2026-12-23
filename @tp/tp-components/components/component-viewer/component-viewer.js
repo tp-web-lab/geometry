@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/component-viewer2.js";export{e as TpComponentViewer};
+import{t as e}from"../../chunks/component-viewer2.js?tpv=51452470144-1";export{e as TpComponentViewer};

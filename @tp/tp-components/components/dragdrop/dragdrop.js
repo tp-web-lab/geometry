@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/dragdrop.js";export{e as TpDragdrop};
+import{t as e}from"../../chunks/dragdrop.js?tpv=51452470144-1";export{e as TpDragdrop};

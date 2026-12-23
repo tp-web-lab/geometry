@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/tabs.js";export{e as TpTabs};
+import{t as e}from"../../chunks/tabs.js?tpv=51452470144-1";export{e as TpTabs};
