@@ -1,1 +1,1 @@
-import{i as e,n as t,r as n,t as r}from"../../chunks/yakazu-prolog.js?tpv=51772130886-1";export{r as evaluateYakazu,t as generateYakazu,n as solveYakazu,e as traceYakazu};
+import{i as e,n as t,r as n,t as r}from"../../chunks/yakazu-prolog.js?tpv=51783502810-1";export{r as evaluateYakazu,t as generateYakazu,n as solveYakazu,e as traceYakazu};

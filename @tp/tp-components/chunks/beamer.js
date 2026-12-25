@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime.js?tpv=51772130886-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+import{n as e}from"./rolldown-runtime.js?tpv=51783502810-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
   <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M2 3h20M4 3v13h16V3M12 16v3m-5 3 5-3 5 3"/>
   <g fill="currentColor" transform="translate(5.25 2.75) scale(.10547)">
     <path d="M29.2 63H28c-.5 5.1-1.2 11.3-10 11.3h-4c-2.3 0-2.4-.3-2.4-2V45.8c0-1.7 0-2.4 4.7-2.4h1.6v-1.5c-1.9.1-6.3.1-8.4.1c-1.9 0-5.8 0-7.5-.1v1.5h1.1c3.8 0 3.9.5 3.9 2.3v26.1c0 1.8-.1 2.3-3.9 2.3H2v1.5h25.8z"/>

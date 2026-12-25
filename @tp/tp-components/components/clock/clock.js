@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/clock.js?tpv=51772130886-1";export{e as TpClock};
+import{t as e}from"../../chunks/clock.js?tpv=51783502810-1";export{e as TpClock};

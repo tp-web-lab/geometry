@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/icon-picker2.js?tpv=51772130886-1";export{e as TpIconPicker};
+import{t as e}from"../../chunks/icon-picker2.js?tpv=51783502810-1";export{e as TpIconPicker};

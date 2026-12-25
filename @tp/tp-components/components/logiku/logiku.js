@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/logiku2.js?tpv=51772130886-1";export{e as TpLogiku};
+import{t as e}from"../../chunks/logiku2.js?tpv=51783502810-1";export{e as TpLogiku};

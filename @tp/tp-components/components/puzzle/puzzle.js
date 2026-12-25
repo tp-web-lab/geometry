@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/puzzle2.js?tpv=51772130886-1";export{e as TpPuzzle};
+import{t as e}from"../../chunks/puzzle2.js?tpv=51783502810-1";export{e as TpPuzzle};

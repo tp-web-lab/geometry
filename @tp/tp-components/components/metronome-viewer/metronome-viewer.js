@@ -1,4 +1,4 @@
-import{chooseSaveTarget as e,saveBlob as t}from"../../utilities/save-file.js?tpv=51772130886-1";import{TpGraphicViewer as n}from"../markup-viewer/graphic-viewer.js?tpv=51772130886-1";import{configureLanguageHelp as r,showViewerLanguageHelp as i}from"../markup-viewer/language-help.js?tpv=51772130886-1";import{t as a}from"../../chunks/metronome2.js?tpv=51772130886-1";import{syncSetting as o}from"./sync-setting.js?tpv=51772130886-1";var s=`
+import{chooseSaveTarget as e,saveBlob as t}from"../../utilities/save-file.js?tpv=51783502810-1";import{TpGraphicViewer as n}from"../markup-viewer/graphic-viewer.js?tpv=51783502810-1";import{configureLanguageHelp as r,showViewerLanguageHelp as i}from"../markup-viewer/language-help.js?tpv=51783502810-1";import{t as a}from"../../chunks/metronome2.js?tpv=51783502810-1";import{syncSetting as o}from"./sync-setting.js?tpv=51783502810-1";var s=`
 <article>
 <h3>Prompt sheet</h3>
 <pre><code>song: Rehearsal

@@ -1,4 +1,4 @@
-import{t as e}from"../../chunks/playground.js?tpv=51772130886-1";import{createCommonRuntimeScript as t,createConsoleBridgeScript as n,createStaticBlobUrls as r,createTypescriptModuleBlobUrls as i}from"../playground/playground-build-utils.js?tpv=51772130886-1";import{buildBrowserTestDocument as a}from"../playground/browser-test-document.js?tpv=51772130886-1";import{TpTypescriptProject as o}from"./typescript-project.js?tpv=51772130886-1";function s(e){return e===void 0?``:`
+import{t as e}from"../../chunks/playground.js?tpv=51783502810-1";import{createCommonRuntimeScript as t,createConsoleBridgeScript as n,createStaticBlobUrls as r,createTypescriptModuleBlobUrls as i}from"../playground/playground-build-utils.js?tpv=51783502810-1";import{buildBrowserTestDocument as a}from"../playground/browser-test-document.js?tpv=51783502810-1";import{TpTypescriptProject as o}from"./typescript-project.js?tpv=51783502810-1";function s(e){return e===void 0?``:`
 <script type="importmap">
 ${JSON.stringify(e,null,2)}
 <\/script>

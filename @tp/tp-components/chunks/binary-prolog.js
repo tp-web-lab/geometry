@@ -1,4 +1,4 @@
-async function e(){let{createPrologEngine:e}=await import(`../components/prolog/prolog-engine.js?tpv=51772130886-1`),{prolog:t}=await e(()=>{});return await t.load_string(`:- use_module(library(clpfd)).
+async function e(){let{createPrologEngine:e}=await import(`../components/prolog/prolog-engine.js?tpv=51783502810-1`),{prolog:t}=await e(()=>{});return await t.load_string(`:- use_module(library(clpfd)).
 :- use_module(library(random)).
 
 % In a clue grid, -1 is empty; both 0 and 1 are playable digits.

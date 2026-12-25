@@ -1,1 +1,1 @@
-import{n as e,t}from"../../chunks/notebook2.js?tpv=51772130886-1";export{t as TpNotebook,e as getNotebookLoaderUrl};
+import{n as e,t}from"../../chunks/notebook2.js?tpv=51783502810-1";export{t as TpNotebook,e as getNotebookLoaderUrl};

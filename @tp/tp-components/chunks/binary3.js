@@ -1,4 +1,4 @@
-import{t as e}from"./markdown-style-registry.js?tpv=51772130886-1";var t=`tp-md-binary-styles`,n=`
+import{t as e}from"./markdown-style-registry.js?tpv=51783502810-1";var t=`tp-md-binary-styles`,n=`
 .tp-binary {
   box-sizing: border-box;
   display: block;

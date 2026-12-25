@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/markup-blog2.js?tpv=51772130886-1";var t=class extends e{get fixedLanguage(){return`markdown`}};customElements.get(`tp-markdown-blog`)||customElements.define(`tp-markdown-blog`,t);export{t as TpMarkdownBlog};
+import{t as e}from"../../chunks/markup-blog2.js?tpv=51783502810-1";var t=class extends e{get fixedLanguage(){return`markdown`}};customElements.get(`tp-markdown-blog`)||customElements.define(`tp-markdown-blog`,t);export{t as TpMarkdownBlog};
 //# sourceMappingURL=markdown-blog.js.map

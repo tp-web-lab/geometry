@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/table-rich-latex.js?tpv=51772130886-1";export{e as tableRichLatex};
+import{t as e}from"../../chunks/table-rich-latex.js?tpv=51783502810-1";export{e as tableRichLatex};

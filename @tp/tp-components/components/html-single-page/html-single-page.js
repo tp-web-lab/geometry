@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/markup-single-page.js?tpv=51772130886-1";var t=class extends e{get fixedLanguage(){return`html`}};customElements.get(`tp-html-single-page`)||customElements.define(`tp-html-single-page`,t);export{t as TpHtmlSinglePage};
+import{t as e}from"../../chunks/markup-single-page.js?tpv=51783502810-1";var t=class extends e{get fixedLanguage(){return`html`}};customElements.get(`tp-html-single-page`)||customElements.define(`tp-html-single-page`,t);export{t as TpHtmlSinglePage};
 //# sourceMappingURL=html-single-page.js.map

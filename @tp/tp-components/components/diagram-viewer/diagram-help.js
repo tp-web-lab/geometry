@@ -1,4 +1,4 @@
-import{t as e}from"../../chunks/html.js?tpv=51772130886-1";var t=`
+import{t as e}from"../../chunks/html.js?tpv=51783502810-1";var t=`
 <article>
   <p>Open a diagram to see a complete example. Copy its source into the editor and select <strong>Run</strong>. The first line selects the diagram type. Keep the spelling, indentation and any <code>-beta</code> suffix shown.</p>
   <p><strong>Pele</strong> and <strong>Mermaid</strong> share 30 diagram families. Only Pele supports <code>agentflow-beta</code> and <code>usecase-beta</code> in this viewer. Switch engines with the toolbar button to compare layouts.</p>

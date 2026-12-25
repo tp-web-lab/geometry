@@ -1,5 +1,5 @@
 import { describe, expect, it } from '@tp/test';
-import { add, Counter } from './main.js?tpv=51772130886-1';
+import { add, Counter } from './main.js?tpv=51783502810-1';
 
 describe('add()', () => {
   it('adds two numbers', () => {

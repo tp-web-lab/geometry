@@ -1,2 +1,2 @@
-import{TpJavascriptPlayground as e}from"../javascript-playground/javascript-playground.js?tpv=51772130886-1";var t=class extends e{get viewerMode(){return!0}};customElements.get(`tp-javascript-viewer`)||customElements.define(`tp-javascript-viewer`,t);export{t as TpJavascriptViewer};
+import{TpJavascriptPlayground as e}from"../javascript-playground/javascript-playground.js?tpv=51783502810-1";var t=class extends e{get viewerMode(){return!0}};customElements.get(`tp-javascript-viewer`)||customElements.define(`tp-javascript-viewer`,t);export{t as TpJavascriptViewer};
 //# sourceMappingURL=javascript-viewer.js.map

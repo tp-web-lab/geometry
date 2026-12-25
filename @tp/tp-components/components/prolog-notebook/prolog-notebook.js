@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/notebook2.js?tpv=51772130886-1";var t=class extends e{connectedCallback(){this.hasAttribute(`language`)||this.setAttribute(`language`,`prolog`),super.connectedCallback()}};customElements.get(`tp-prolog-notebook`)||customElements.define(`tp-prolog-notebook`,t);export{t as TpPrologNotebook};
+import{t as e}from"../../chunks/notebook2.js?tpv=51783502810-1";var t=class extends e{connectedCallback(){this.hasAttribute(`language`)||this.setAttribute(`language`,`prolog`),super.connectedCallback()}};customElements.get(`tp-prolog-notebook`)||customElements.define(`tp-prolog-notebook`,t);export{t as TpPrologNotebook};
 //# sourceMappingURL=prolog-notebook.js.map

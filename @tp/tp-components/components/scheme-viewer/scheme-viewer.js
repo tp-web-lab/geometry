@@ -1,2 +1,2 @@
-import{TpSchemePlayground as e}from"../scheme-playground/scheme-playground.js?tpv=51772130886-1";var t=class extends e{get viewerMode(){return!0}};customElements.get(`tp-scheme-viewer`)||customElements.define(`tp-scheme-viewer`,t);export{t as TpSchemeViewer};
+import{TpSchemePlayground as e}from"../scheme-playground/scheme-playground.js?tpv=51783502810-1";var t=class extends e{get viewerMode(){return!0}};customElements.get(`tp-scheme-viewer`)||customElements.define(`tp-scheme-viewer`,t);export{t as TpSchemeViewer};
 //# sourceMappingURL=scheme-viewer.js.map

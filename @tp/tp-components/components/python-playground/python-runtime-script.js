@@ -1,4 +1,4 @@
-import{n as e,t}from"../../chunks/tool-loading.js?tpv=51772130886-1";var n=`https://cdn.jsdelivr.net/pyodide/v0.29.3/full/`,r=`${n}pyodide.js`,i=3;function a(a={}){let o=`
+import{n as e,t}from"../../chunks/tool-loading.js?tpv=51783502810-1";var n=`https://cdn.jsdelivr.net/pyodide/v0.29.3/full/`,r=`${n}pyodide.js`,i=3;function a(a={}){let o=`
 (() => {
   const runtimeOwner = window;
   const runtimeKey = '__tpPythonPlaygroundPyodideRuntime';

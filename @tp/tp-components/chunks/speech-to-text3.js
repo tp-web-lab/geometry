@@ -1,4 +1,4 @@
-import{t as e}from"./markdown-style-registry.js?tpv=51772130886-1";var t=`tp-md-speech-to-text-styles`,n=`
+import{t as e}from"./markdown-style-registry.js?tpv=51783502810-1";var t=`tp-md-speech-to-text-styles`,n=`
 .tp-md-speech-to-text,
 .tp-md-speech-to-text-block {
   display: grid;

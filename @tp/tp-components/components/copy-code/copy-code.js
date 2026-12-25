@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/copy-code.js?tpv=51772130886-1";export{e as TpCopyCode};
+import{t as e}from"../../chunks/copy-code.js?tpv=51783502810-1";export{e as TpCopyCode};

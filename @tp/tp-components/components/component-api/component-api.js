@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/component-api2.js?tpv=51772130886-1";export{e as TpComponentApi};
+import{t as e}from"../../chunks/component-api2.js?tpv=51783502810-1";export{e as TpComponentApi};

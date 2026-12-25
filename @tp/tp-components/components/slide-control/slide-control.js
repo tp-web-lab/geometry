@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/slide-control.js?tpv=51772130886-1";export{e as TpSlideControl};
+import{t as e}from"../../chunks/slide-control.js?tpv=51783502810-1";export{e as TpSlideControl};

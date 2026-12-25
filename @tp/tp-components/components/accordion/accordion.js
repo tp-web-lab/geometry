@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/accordion.js?tpv=51772130886-1";export{e as TpAccordion};
+import{t as e}from"../../chunks/accordion.js?tpv=51783502810-1";export{e as TpAccordion};

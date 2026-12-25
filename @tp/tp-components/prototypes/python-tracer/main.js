@@ -1,11 +1,11 @@
 import { chooseSaveTarget, saveBlob } from "/src/utilities/save-file.ts";
-import { createConnectors } from "./connectors.js?tpv=51772130886-1";
+import { createConnectors } from "./connectors.js?tpv=51783502810-1";
 import "/src/components/code-editor/code-editor.ts";
 import "/src/components/icon-button/icon-button.ts";
 import "/src/components/button/button.ts";
 import "/src/components/divider/divider.ts";
-import { template } from "./template.js?tpv=51772130886-1";
-import { parseTrace } from "./trace-file.js?tpv=51772130886-1";
+import { template } from "./template.js?tpv=51783502810-1";
+import { parseTrace } from "./trace-file.js?tpv=51783502810-1";
 export const examples = {
 	students:
 		"students = [\n    {'name': 'Ada', 'scores': (90, 95)},\n    {'name': 'Bob', 'scores': (80, 70)},\n]\ntop = None\nbest = -1\nfor s in students:\n    avg = sum(s['scores']) / 2\n    if avg > best:\n        best = avg\n        top = s['name']\nprint(top, best)",

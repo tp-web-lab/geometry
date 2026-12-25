@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/notebook2.js?tpv=51772130886-1";var t=class extends e{connectedCallback(){this.hasAttribute(`language`)||this.setAttribute(`language`,`scheme`),super.connectedCallback()}};customElements.get(`tp-scheme-notebook`)||customElements.define(`tp-scheme-notebook`,t);export{t as TpSchemeNotebook};
+import{t as e}from"../../chunks/notebook2.js?tpv=51783502810-1";var t=class extends e{connectedCallback(){this.hasAttribute(`language`)||this.setAttribute(`language`,`scheme`),super.connectedCallback()}};customElements.get(`tp-scheme-notebook`)||customElements.define(`tp-scheme-notebook`,t);export{t as TpSchemeNotebook};
 //# sourceMappingURL=scheme-notebook.js.map

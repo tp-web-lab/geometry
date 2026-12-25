@@ -1,2 +1,2 @@
-import{TpBase as e}from"../components/base/base.js?tpv=51772130886-1";var t=`tp-biblio{display:none!important}`,n=class extends e{static componentStyle={id:`tp-biblio-styles`,cssText:t};get ref(){return this.getAttribute(`ref`)??``}set ref(e){this.setAttribute(`ref`,e)}};customElements.get(`tp-biblio`)||customElements.define(`tp-biblio`,n);export{n as t};
+import{TpBase as e}from"../components/base/base.js?tpv=51783502810-1";var t=`tp-biblio{display:none!important}`,n=class extends e{static componentStyle={id:`tp-biblio-styles`,cssText:t};get ref(){return this.getAttribute(`ref`)??``}set ref(e){this.setAttribute(`ref`,e)}};customElements.get(`tp-biblio`)||customElements.define(`tp-biblio`,n);export{n as t};
 //# sourceMappingURL=biblio2.js.map

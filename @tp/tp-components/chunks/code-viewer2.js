@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime.js?tpv=51772130886-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+import{n as e}from"./rolldown-runtime.js?tpv=51783502810-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
   <title>code-viewer</title>
   <svg x="1" y="1" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="m12.89 3l1.96.4L11.11 21l-1.96-.4zm6.7 9L16 8.41V5.58L22.42 12L16 18.41v-2.83zM1.58 12L8 5.58v2.83L4.41 12L8 15.58v2.83z"/></svg>
   <circle cx="17.5" cy="17.5" r="5.5" fill="var(--tp-paper-color, Canvas)"/>

@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/midi-player2.js?tpv=51772130886-1";export{e as TpMidiPlayer};
+import{t as e}from"../../chunks/midi-player2.js?tpv=51783502810-1";export{e as TpMidiPlayer};

@@ -1,5 +1,5 @@
 import { describe, expect, it } from '@tp/test';
-import { getTitleText, setupButton } from './main.js?tpv=51772130886-1';
+import { getTitleText, setupButton } from './main.js?tpv=51783502810-1';
 
 describe('HTML document', () => {
   it('has a title', () => {

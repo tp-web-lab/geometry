@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/save-image.js?tpv=51772130886-1";export{e as TpSaveImage};
+import{t as e}from"../../chunks/save-image.js?tpv=51783502810-1";export{e as TpSaveImage};

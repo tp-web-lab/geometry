@@ -1,1 +1,1 @@
-import{a as e,i as t,n,o as r,r as i,t as a}from"../../chunks/spreadsheet-editor2.js?tpv=51772130886-1";export{a as TpSpreadsheetEditor,n as cellCoordinates,i as columnName,t as parseSpreadsheetCsv,e as serializeSpreadsheetCsv,r as translateSpreadsheetFormula};
+import{a as e,i as t,n,o as r,r as i,t as a}from"../../chunks/spreadsheet-editor2.js?tpv=51783502810-1";export{a as TpSpreadsheetEditor,n as cellCoordinates,i as columnName,t as parseSpreadsheetCsv,e as serializeSpreadsheetCsv,r as translateSpreadsheetFormula};
