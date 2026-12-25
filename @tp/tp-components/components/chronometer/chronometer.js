@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/chronometer.js?tpv=51763526305-1";export{e as TpChronometer};
+import{t as e}from"../../chunks/chronometer.js?tpv=51772130886-1";export{e as TpChronometer};

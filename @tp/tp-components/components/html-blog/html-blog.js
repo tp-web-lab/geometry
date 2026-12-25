@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/markup-blog2.js?tpv=51763526305-1";var t=class extends e{get fixedLanguage(){return`html`}};customElements.get(`tp-html-blog`)||customElements.define(`tp-html-blog`,t);export{t as TpHtmlBlog};
+import{t as e}from"../../chunks/markup-blog2.js?tpv=51772130886-1";var t=class extends e{get fixedLanguage(){return`html`}};customElements.get(`tp-html-blog`)||customElements.define(`tp-html-blog`,t);export{t as TpHtmlBlog};
 //# sourceMappingURL=html-blog.js.map

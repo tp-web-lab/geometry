@@ -1,2 +1,2 @@
-import{n as e}from"./rolldown-runtime.js?tpv=51763526305-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m2 16 6 -6 3 3 4 -4 7 7"/><path d="M2 19h20"/></g></svg>`;export{t as n,n as t};
+import{n as e}from"./rolldown-runtime.js?tpv=51772130886-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m2 16 6 -6 3 3 4 -4 7 7"/><path d="M2 19h20"/></g></svg>`;export{t as n,n as t};
 //# sourceMappingURL=slope-simulator.js.map

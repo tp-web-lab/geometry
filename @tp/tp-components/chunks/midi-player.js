@@ -1,3 +1,3 @@
-import{n as e}from"./rolldown-runtime.js?tpv=51763526305-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M12 4v16M17 4v16"/><path fill="currentColor" d="M6 5h2v8H6zM16 5h2v8h-2z"/></svg>
+import{n as e}from"./rolldown-runtime.js?tpv=51772130886-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M7 4v16M12 4v16M17 4v16"/><path fill="currentColor" d="M6 5h2v8H6zM16 5h2v8h-2z"/></svg>
 `;export{t as n,n as t};
 //# sourceMappingURL=midi-player.js.map

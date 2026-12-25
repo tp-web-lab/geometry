@@ -1,2 +1,2 @@
-import{n as e}from"./chunk-Y2CYZVJY.js?tpv=51763526305-1";var t=class{constructor(e){this.init=e,this.records=this.init()}static{e(this,`ImperativeState`)}reset(){this.records=this.init()}};export{t};
+import{n as e}from"./chunk-Y2CYZVJY.js?tpv=51772130886-1";var t=class{constructor(e){this.init=e,this.records=this.init()}static{e(this,`ImperativeState`)}reset(){this.records=this.init()}};export{t};
 //# sourceMappingURL=chunk-2Q5K7J3B.js.map

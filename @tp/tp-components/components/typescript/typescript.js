@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/typescript2.js?tpv=51763526305-1";export{e as TpTypescript};
+import{t as e}from"../../chunks/typescript2.js?tpv=51772130886-1";export{e as TpTypescript};

@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/markup-single-page.js?tpv=51763526305-1";var t=class extends e{get fixedLanguage(){return`asciidoc`}};customElements.get(`tp-asciidoc-single-page`)||customElements.define(`tp-asciidoc-single-page`,t);export{t as TpAsciidocSinglePage};
+import{t as e}from"../../chunks/markup-single-page.js?tpv=51772130886-1";var t=class extends e{get fixedLanguage(){return`asciidoc`}};customElements.get(`tp-asciidoc-single-page`)||customElements.define(`tp-asciidoc-single-page`,t);export{t as TpAsciidocSinglePage};
 //# sourceMappingURL=asciidoc-single-page.js.map

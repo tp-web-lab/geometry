@@ -1,4 +1,4 @@
-import{n as e}from"./chunk-Y2CYZVJY.js?tpv=51763526305-1";var t=e(()=>`
+import{n as e}from"./chunk-Y2CYZVJY.js?tpv=51772130886-1";var t=e(()=>`
   /* Font Awesome icon styling - consolidated */
   .label-icon {
     display: inline-block;

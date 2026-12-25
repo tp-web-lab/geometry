@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/avatar-group.js?tpv=51763526305-1";export{e as TpAvatarGroup};
+import{t as e}from"../../chunks/avatar-group.js?tpv=51772130886-1";export{e as TpAvatarGroup};

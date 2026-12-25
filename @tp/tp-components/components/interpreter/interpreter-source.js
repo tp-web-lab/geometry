@@ -1,2 +1,2 @@
-import{selectComponentSource as e}from"../../utilities/component-script.js?tpv=51763526305-1";import{getCodeFromFile as t,getCodeFromScript as n}from"../../utilities/code.js?tpv=51763526305-1";async function r(r,i){let a=e(r);return a.kind===`src`?(await t(a.text,i,r)).value:a.kind===`value`?a.text:n(i,r)?.value??``}export{r as readInterpreterSource};
+import{selectComponentSource as e}from"../../utilities/component-script.js?tpv=51772130886-1";import{getCodeFromFile as t,getCodeFromScript as n}from"../../utilities/code.js?tpv=51772130886-1";async function r(r,i){let a=e(r);return a.kind===`src`?(await t(a.text,i,r)).value:a.kind===`value`?a.text:n(i,r)?.value??``}export{r as readInterpreterSource};
 //# sourceMappingURL=interpreter-source.js.map

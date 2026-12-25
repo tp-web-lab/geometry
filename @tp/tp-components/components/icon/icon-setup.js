@@ -1,2 +1,2 @@
-import{hasTpIcon as e,registerTpIconLibrary as t}from"./icon-registry.js?tpv=51763526305-1";import{t as n}from"../../chunks/icon-internal.js?tpv=51763526305-1";function r(){e(`close`,`tp`)&&e(`check`,`tp`)||t(`tp`,n)}export{r as setupTpIcons};
+import{hasTpIcon as e,registerTpIconLibrary as t}from"./icon-registry.js?tpv=51772130886-1";import{t as n}from"../../chunks/icon-internal.js?tpv=51772130886-1";function r(){e(`close`,`tp`)&&e(`check`,`tp`)||t(`tp`,n)}export{r as setupTpIcons};
 //# sourceMappingURL=icon-setup.js.map

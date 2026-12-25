@@ -1,4 +1,4 @@
-import{t as e}from"./markdown-style-registry.js?tpv=51763526305-1";var t=`tp-md-map-styles`,n=`
+import{t as e}from"./markdown-style-registry.js?tpv=51772130886-1";var t=`tp-md-map-styles`,n=`
 .tp-md-map {
   inline-size: 100%;
   block-size: 24rem;

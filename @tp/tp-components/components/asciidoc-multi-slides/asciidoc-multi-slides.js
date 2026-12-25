@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/markup-multi-slides.js?tpv=51763526305-1";var t=class extends e{get fixedLanguage(){return`asciidoc`}};customElements.get(`tp-asciidoc-multi-slides`)||customElements.define(`tp-asciidoc-multi-slides`,t);export{t as TpAsciidocMultiSlides};
+import{t as e}from"../../chunks/markup-multi-slides.js?tpv=51772130886-1";var t=class extends e{get fixedLanguage(){return`asciidoc`}};customElements.get(`tp-asciidoc-multi-slides`)||customElements.define(`tp-asciidoc-multi-slides`,t);export{t as TpAsciidocMultiSlides};
 //# sourceMappingURL=asciidoc-multi-slides.js.map

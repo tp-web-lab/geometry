@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/mathfield.js?tpv=51763526305-1";export{e as TpMathfield};
+import{t as e}from"../../chunks/mathfield.js?tpv=51772130886-1";export{e as TpMathfield};

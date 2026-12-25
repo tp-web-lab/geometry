@@ -1,4 +1,4 @@
-import{t as e}from"../../chunks/playground.js?tpv=51763526305-1";import{buildPrologExecutionDocument as t}from"./prolog-execution-document.js?tpv=51763526305-1";import{TpPrologProject as n}from"./prolog-project.js?tpv=51763526305-1";import{buildPrologTestDocument as r}from"./prolog-test-document.js?tpv=51763526305-1";var i=class extends e{get supportsTestExecution(){return!0}createEmptyProject(){return new n({name:`Prolog project`,entry:`/program.pl`,query:`/query.pl`,files:[{path:`/program.pl`,language:`prolog`,content:`parent(ada, byron).
+import{t as e}from"../../chunks/playground.js?tpv=51772130886-1";import{buildPrologExecutionDocument as t}from"./prolog-execution-document.js?tpv=51772130886-1";import{TpPrologProject as n}from"./prolog-project.js?tpv=51772130886-1";import{buildPrologTestDocument as r}from"./prolog-test-document.js?tpv=51772130886-1";var i=class extends e{get supportsTestExecution(){return!0}createEmptyProject(){return new n({name:`Prolog project`,entry:`/program.pl`,query:`/query.pl`,files:[{path:`/program.pl`,language:`prolog`,content:`parent(ada, byron).
 parent(ada, charles).
 parent(byron, diana).
 

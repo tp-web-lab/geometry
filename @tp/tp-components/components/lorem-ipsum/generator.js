@@ -1,1 +1,1 @@
-import{i as e,n as t,r as n,t as r}from"../../chunks/lorem.js?tpv=51763526305-1";export{r as DEFAULT_OPTIONS,t as readLoremType,n as readOptionalInteger,e as renderLorem};
+import{i as e,n as t,r as n,t as r}from"../../chunks/lorem.js?tpv=51772130886-1";export{r as DEFAULT_OPTIONS,t as readLoremType,n as readOptionalInteger,e as renderLorem};

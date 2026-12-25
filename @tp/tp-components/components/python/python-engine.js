@@ -1,4 +1,4 @@
-import{interpreterConsole as e}from"../interpreter/interpreter-console.js?tpv=51763526305-1";import{createPyodideRuntimeScript as t}from"../python-playground/python-runtime-script.js?tpv=51763526305-1";var n=`
+import{interpreterConsole as e}from"../interpreter/interpreter-console.js?tpv=51772130886-1";import{createPyodideRuntimeScript as t}from"../python-playground/python-runtime-script.js?tpv=51772130886-1";var n=`
 from io import StringIO
 from itertools import count
 from weakref import WeakKeyDictionary

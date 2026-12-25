@@ -1,4 +1,4 @@
-import{t as e}from"./markdown-style-registry.js?tpv=51763526305-1";var t=`tp-md-music-styles`,n=`
+import{t as e}from"./markdown-style-registry.js?tpv=51772130886-1";var t=`tp-md-music-styles`,n=`
 .tp-md-music {
   display: grid;
   gap: 0.75rem;

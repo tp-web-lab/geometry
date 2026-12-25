@@ -50,7 +50,7 @@ try {
 			executable.textContent = script.textContent;
 			script.replaceWith(executable);
 		});
-	await import("/docs/components/_shared/component-preview.js?tpv=51763526305-1");
+	await import("/docs/components/_shared/component-preview.js?tpv=51772130886-1");
 	await customElements.whenDefined(`tp-${config.component}`);
 	const snapshot = () =>
 		Object.fromEntries(

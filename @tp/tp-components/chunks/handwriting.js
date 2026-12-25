@@ -1,4 +1,4 @@
-import{t as e}from"./markdown-style-registry.js?tpv=51763526305-1";var t=`tp-md-handwriting-styles`,n=`
+import{t as e}from"./markdown-style-registry.js?tpv=51772130886-1";var t=`tp-md-handwriting-styles`,n=`
 .tp-md-handwriting-rendered {
   font-size: 1.35em;
   white-space: pre-wrap;

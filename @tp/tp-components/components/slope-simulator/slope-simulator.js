@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/slope-simulator2.js?tpv=51763526305-1";export{e as TpSlopeSimulator};
+import{t as e}from"../../chunks/slope-simulator2.js?tpv=51772130886-1";export{e as TpSlopeSimulator};
