@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/slide-note.js?tpv=51452470144-1";export{e as TpSlideNote};
+import{t as e}from"../../chunks/slide-note.js?tpv=51763526305-1";export{e as TpSlideNote};

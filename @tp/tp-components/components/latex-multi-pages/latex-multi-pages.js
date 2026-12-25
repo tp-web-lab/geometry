@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/markup-multi-pages.js?tpv=51452470144-1";var t=class extends e{get fixedLanguage(){return`latex`}};customElements.get(`tp-latex-multi-pages`)||customElements.define(`tp-latex-multi-pages`,t);export{t as TpLatexMultiPages};
+import{t as e}from"../../chunks/markup-multi-pages.js?tpv=51763526305-1";var t=class extends e{get fixedLanguage(){return`latex`}};customElements.get(`tp-latex-multi-pages`)||customElements.define(`tp-latex-multi-pages`,t);export{t as TpLatexMultiPages};
 //# sourceMappingURL=latex-multi-pages.js.map

@@ -1,1 +1,1 @@
-import{GlobalDefinitionList as e}from"./global-definitions.js?tpv=51452470144-1";export{e as GlobalBibliography};
+import{GlobalDefinitionList as e}from"./global-definitions.js?tpv=51763526305-1";export{e as GlobalBibliography};

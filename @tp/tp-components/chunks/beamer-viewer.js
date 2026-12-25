@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime.js?tpv=51452470144-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+import{n as e}from"./rolldown-runtime.js?tpv=51763526305-1";var t=e({default:()=>n}),n=`<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
   <title>beamer-viewer</title>
   <g transform="translate(1 1) scale(.75)">
     <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M2 3h20M4 3v13h16V3M12 16v3m-5 3 5-3 5 3"/>

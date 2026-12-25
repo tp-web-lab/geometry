@@ -1,4 +1,4 @@
-import './counter.js?tpv=51452470144-1'; 
+import './counter.js?tpv=51763526305-1'; 
 
 const output = document.getElementById('output');
 

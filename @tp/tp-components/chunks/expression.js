@@ -1,2 +1,2 @@
-import{t as e}from"./parser.js?tpv=51452470144-1";function t(t,n=`math`){if(n===`math`&&!/^[0-9+\-*/^().,\s_a-zA-Z]+$/.test(t))throw Error(`Forbidden expression: ${t}`);let r=e(t,n);return e=>{let n=r(e);if(typeof n!=`number`||!Number.isFinite(n))throw Error(`Invalid result for: ${t}`);return n}}function n(e,n={}){return t(e)(n)}export{n,t};
+import{t as e}from"./parser.js?tpv=51763526305-1";function t(t,n=`math`){if(n===`math`&&!/^[0-9+\-*/^().,\s_a-zA-Z]+$/.test(t))throw Error(`Forbidden expression: ${t}`);let r=e(t,n);return e=>{let n=r(e);if(typeof n!=`number`||!Number.isFinite(n))throw Error(`Invalid result for: ${t}`);return n}}function n(e,n={}){return t(e)(n)}export{n,t};
 //# sourceMappingURL=expression.js.map

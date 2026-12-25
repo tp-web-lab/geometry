@@ -1,1 +1,1 @@
-import{n as e}from"../chunks/theme.js?tpv=51452470144-1";export{e as syncIframeColor};
+import{n as e}from"../chunks/theme.js?tpv=51763526305-1";export{e as syncIframeColor};

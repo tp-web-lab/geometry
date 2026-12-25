@@ -1,1 +1,1 @@
-import{n as e,r as t,t as n}from"../chunks/component-doc2.js?tpv=51452470144-1";export{n as clearComponentDocCache,e as componentAttributes,t as getComponentDoc};
+import{n as e,r as t,t as n}from"../chunks/component-doc2.js?tpv=51763526305-1";export{n as clearComponentDocCache,e as componentAttributes,t as getComponentDoc};

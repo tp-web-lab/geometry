@@ -1,4 +1,4 @@
-import{t as e}from"./markdown-style-registry.js?tpv=51452470144-1";var t=`tp-md-slide-runtime-styles`,n=`
+import{t as e}from"./markdown-style-registry.js?tpv=51763526305-1";var t=`tp-md-slide-runtime-styles`,n=`
 .tp-md-slide.reveal {
   box-sizing: border-box;
   inline-size: 100%;

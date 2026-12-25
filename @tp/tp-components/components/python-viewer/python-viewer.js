@@ -1,2 +1,2 @@
-import{TpPythonPlayground as e}from"../python-playground/python-playground.js?tpv=51452470144-1";var t=class extends e{get viewerMode(){return!0}};customElements.get(`tp-python-viewer`)||customElements.define(`tp-python-viewer`,t);export{t as TpPythonViewer};
+import{TpPythonPlayground as e}from"../python-playground/python-playground.js?tpv=51763526305-1";var t=class extends e{get viewerMode(){return!0}};customElements.get(`tp-python-viewer`)||customElements.define(`tp-python-viewer`,t);export{t as TpPythonViewer};
 //# sourceMappingURL=python-viewer.js.map

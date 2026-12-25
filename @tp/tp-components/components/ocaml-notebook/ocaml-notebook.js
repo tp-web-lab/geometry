@@ -1,2 +1,2 @@
-import{t as e}from"../../chunks/notebook2.js?tpv=51452470144-1";var t=class extends e{connectedCallback(){this.hasAttribute(`language`)||this.setAttribute(`language`,`ocaml`),super.connectedCallback()}};customElements.get(`tp-ocaml-notebook`)||customElements.define(`tp-ocaml-notebook`,t);export{t as TpOCamlNotebook};
+import{t as e}from"../../chunks/notebook2.js?tpv=51763526305-1";var t=class extends e{connectedCallback(){this.hasAttribute(`language`)||this.setAttribute(`language`,`ocaml`),super.connectedCallback()}};customElements.get(`tp-ocaml-notebook`)||customElements.define(`tp-ocaml-notebook`,t);export{t as TpOCamlNotebook};
 //# sourceMappingURL=ocaml-notebook.js.map

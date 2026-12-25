@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/console.js?tpv=51452470144-1";export{e as TpConsole};
+import{t as e}from"../../chunks/console.js?tpv=51763526305-1";export{e as TpConsole};

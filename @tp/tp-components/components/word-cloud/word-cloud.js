@@ -1,1 +1,1 @@
-import{n as e,r as t,t as n}from"../../chunks/word-cloud2.js?tpv=51452470144-1";export{n as TpWordCloud,e as fitsCloud,t as insideCloud};
+import{n as e,r as t,t as n}from"../../chunks/word-cloud2.js?tpv=51763526305-1";export{n as TpWordCloud,e as fitsCloud,t as insideCloud};

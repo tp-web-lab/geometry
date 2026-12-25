@@ -1,1 +1,1 @@
-import{a as e,i as t,n,o as r,r as i,t as a}from"../chunks/personal-annotations.js?tpv=51452470144-1";export{a as PersonalAnnotations,n as annotationMarkups,i as annotationTarget,t as parseAnnotations,e as renderAnnotation,r as resolveAnnotationTarget};
+import{a as e,i as t,n,o as r,r as i,t as a}from"../chunks/personal-annotations.js?tpv=51763526305-1";export{a as PersonalAnnotations,n as annotationMarkups,i as annotationTarget,t as parseAnnotations,e as renderAnnotation,r as resolveAnnotationTarget};

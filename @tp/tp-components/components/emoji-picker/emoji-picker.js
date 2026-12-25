@@ -1,1 +1,1 @@
-import{n as e,r as t,t as n}from"../../chunks/emoji-picker.js?tpv=51452470144-1";export{n as TpEmojiPicker,e as getEmojiMetadata,t as parseEmojiTestData};
+import{n as e,r as t,t as n}from"../../chunks/emoji-picker.js?tpv=51763526305-1";export{n as TpEmojiPicker,e as getEmojiMetadata,t as parseEmojiTestData};

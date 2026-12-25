@@ -1,5 +1,5 @@
 import { describe, it, expect } from '@tp/test';
-import { double } from './main.js?tpv=51452470144-1';
+import { double } from './main.js?tpv=51763526305-1';
 describe('Double a number', () => {
   it('doubles positive numbers', () => expect(double(3)).to.equal(6));
   it('preserves zero', () => expect(double(0)).to.equal(0));

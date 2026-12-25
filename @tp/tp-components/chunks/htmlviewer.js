@@ -1,4 +1,4 @@
-import{t as e}from"./markdown2.js?tpv=51452470144-1";var t=`Copy HTML code`,n=`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+import{t as e}from"./markdown2.js?tpv=51763526305-1";var t=`Copy HTML code`,n=`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
   <rect x="9" y="9" width="10" height="10" rx="2" stroke="currentColor" stroke-width="2" />
   <path
     d="M7 15H6C4.89543 15 4 14.1046 4 13V6C4 4.89543 4.89543 4 6 4H13C14.1046 4 15 4.89543 15 6V7"

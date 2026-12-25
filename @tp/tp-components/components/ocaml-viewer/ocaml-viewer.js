@@ -1,2 +1,2 @@
-import{TpOCamlPlayground as e}from"../ocaml-playground/ocaml-playground.js?tpv=51452470144-1";var t=class extends e{get viewerMode(){return!0}};customElements.get(`tp-ocaml-viewer`)||customElements.define(`tp-ocaml-viewer`,t);export{t as TpOCamlViewer};
+import{TpOCamlPlayground as e}from"../ocaml-playground/ocaml-playground.js?tpv=51763526305-1";var t=class extends e{get viewerMode(){return!0}};customElements.get(`tp-ocaml-viewer`)||customElements.define(`tp-ocaml-viewer`,t);export{t as TpOCamlViewer};
 //# sourceMappingURL=ocaml-viewer.js.map

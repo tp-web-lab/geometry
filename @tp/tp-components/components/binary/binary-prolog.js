@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/binary-prolog.js?tpv=51452470144-1";export{e as binaryQuery};
+import{t as e}from"../../chunks/binary-prolog.js?tpv=51763526305-1";export{e as binaryQuery};

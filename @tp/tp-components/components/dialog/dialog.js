@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/dialog.js?tpv=51452470144-1";export{e as TpDialog};
+import{t as e}from"../../chunks/dialog.js?tpv=51763526305-1";export{e as TpDialog};

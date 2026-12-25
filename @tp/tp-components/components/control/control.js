@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/control.js?tpv=51452470144-1";export{e as TpControl};
+import{t as e}from"../../chunks/control.js?tpv=51763526305-1";export{e as TpControl};

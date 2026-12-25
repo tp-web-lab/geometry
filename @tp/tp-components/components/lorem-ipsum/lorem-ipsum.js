@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/lorem-ipsum3.js?tpv=51452470144-1";export{e as TpLoremIpsum};
+import{t as e}from"../../chunks/lorem-ipsum3.js?tpv=51763526305-1";export{e as TpLoremIpsum};

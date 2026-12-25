@@ -1,2 +1,2 @@
-import{n as e}from"./chunk-Y2CYZVJY.js?tpv=51452470144-1";function t(e,t){e.accDescr&&t.setAccDescription?.(e.accDescr),e.accTitle&&t.setAccTitle?.(e.accTitle),e.title&&t.setDiagramTitle?.(e.title)}e(t,`populateCommonDb`);export{t};
+import{n as e}from"./chunk-Y2CYZVJY.js?tpv=51763526305-1";function t(e,t){e.accDescr&&t.setAccDescription?.(e.accDescr),e.accTitle&&t.setAccTitle?.(e.accTitle),e.title&&t.setDiagramTitle?.(e.title)}e(t,`populateCommonDb`);export{t};
 //# sourceMappingURL=chunk-JWPE2WC7.js.map
