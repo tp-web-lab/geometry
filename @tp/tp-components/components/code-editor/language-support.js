@@ -1,1 +1,1 @@
-import{i as e,n as t,r as n,t as r}from"../../chunks/language-support.js?tpv=51783502810-1";export{r as getCatalogLanguageFromFilename,t as getLanguageFileExtension,n as getLoadedLanguageSupport,e as loadLanguageSupport};
+import{i as e,n as t,r as n,t as r}from"../../chunks/language-support.js?tpv=51978839591-1";export{r as getCatalogLanguageFromFilename,t as getLanguageFileExtension,n as getLoadedLanguageSupport,e as loadLanguageSupport};

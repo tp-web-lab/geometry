@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/markup-single-page.js?tpv=51783502810-1";export{e as TpMarkupSinglePage};
+import{t as e}from"../../chunks/markup-single-page.js?tpv=51978839591-1";export{e as TpMarkupSinglePage};

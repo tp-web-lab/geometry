@@ -1,1 +1,1 @@
-import"../metronome-viewer/metronome-viewer.js?tpv=51783502810-1";import{t as e}from"../../chunks/metronome-player2.js?tpv=51783502810-1";export{e as TpMetronomePlayer};
+import"../metronome-viewer/metronome-viewer.js?tpv=51978839591-1";import{t as e}from"../../chunks/metronome-player2.js?tpv=51978839591-1";export{e as TpMetronomePlayer};

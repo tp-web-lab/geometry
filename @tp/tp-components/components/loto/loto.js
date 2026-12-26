@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/loto2.js?tpv=51783502810-1";export{e as TpLoto};
+import{t as e}from"../../chunks/loto2.js?tpv=51978839591-1";export{e as TpLoto};

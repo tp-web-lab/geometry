@@ -1,1 +1,1 @@
-import{n as e,t}from"../../chunks/theorem.js?tpv=51783502810-1";export{t as TpTheorem,e as theoremTypes};
+import{n as e,t}from"../../chunks/theorem.js?tpv=51978839591-1";export{t as TpTheorem,e as theoremTypes};

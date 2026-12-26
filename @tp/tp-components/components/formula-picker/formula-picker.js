@@ -1,1 +1,1 @@
-import{n as e,r as t,t as n}from"../../chunks/formula-picker.js?tpv=51783502810-1";export{n as TpFormulaPicker,e as spreadsheetFormulaNames,t as spreadsheetFormulaSignature};
+import{n as e,r as t,t as n}from"../../chunks/formula-picker.js?tpv=51978839591-1";export{n as TpFormulaPicker,e as spreadsheetFormulaNames,t as spreadsheetFormulaSignature};

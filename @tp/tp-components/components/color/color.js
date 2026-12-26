@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/color.js?tpv=51783502810-1";export{e as TpColor};
+import{t as e}from"../../chunks/color.js?tpv=51978839591-1";export{e as TpColor};

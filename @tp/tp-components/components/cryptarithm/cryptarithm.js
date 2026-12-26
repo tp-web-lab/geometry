@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/cryptarithm.js?tpv=51783502810-1";export{e as TpCryptarithm};
+import{t as e}from"../../chunks/cryptarithm.js?tpv=51978839591-1";export{e as TpCryptarithm};

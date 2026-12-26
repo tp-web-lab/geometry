@@ -1,1 +1,1 @@
-import{t as e}from"../../chunks/markup-multi-slides.js?tpv=51783502810-1";export{e as TpMarkupMultiSlides};
+import{t as e}from"../../chunks/markup-multi-slides.js?tpv=51978839591-1";export{e as TpMarkupMultiSlides};

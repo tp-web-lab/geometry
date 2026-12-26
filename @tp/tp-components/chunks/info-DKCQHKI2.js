@@ -1,1 +1,1 @@
-import"./chunk-KEIR6QF5.js?tpv=51783502810-1";import{n as e}from"./chunk-BIQX33UG.js?tpv=51783502810-1";export{e as createInfoServices};
+import"./chunk-KEIR6QF5.js?tpv=51978839591-1";import{n as e}from"./chunk-BIQX33UG.js?tpv=51978839591-1";export{e as createInfoServices};

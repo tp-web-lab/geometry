@@ -1,2 +1,2 @@
-import{TpProject as e}from"../playground/project.js?tpv=51783502810-1";var t=class t extends e{clone(){return new t(this.toJSON())}};export{t as TpLatexProject};
+import{TpProject as e}from"../playground/project.js?tpv=51978839591-1";var t=class t extends e{clone(){return new t(this.toJSON())}};export{t as TpLatexProject};
 //# sourceMappingURL=latex-project.js.map
